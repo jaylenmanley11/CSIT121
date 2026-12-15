@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student website explaining Core Accessibility API Mappings 1.1.">
+  <title>How Is Core-AAM Used? | Core-AAM 1.1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="site-title">Core-AAM 1.1</p>
+      <p class="tagline">Examples of roles, names, states, and accessibility information.</p>
+      <nav aria-label="Main navigation"><ul><li><a href="index.html">Overview</a></li>
+<li><a href="importance.html">Importance</a></li>
+<li><a href="examples.html" aria-current="page">Examples</a></li>
+<li><a href="sources.html">Sources</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <article class="content-card">
+      <h1>How Is Core-AAM Used?</h1>
+      
+<section aria-labelledby="how">
+<h2 id="how">From a webpage to assistive technology</h2>
+<p>Core-AAM is mainly used by people who build and maintain browsers and other user agents. When a browser reads a webpage, it identifies elements that have meaning and determines how to expose them through the platform's accessibility API. The accessibility API is the connection that assistive technology can use to request information about the interface. A screen reader can then use that information to tell the user what an element is and how it is currently set up.</p>
+<p>For example, imagine a webpage with a button labeled “Submit.” The browser can expose that the control has the role of a button and that its accessible name is “Submit.” A screen reader may announce something like “Submit, button,” although the exact wording depends on the screen reader and platform. This gives the user both the purpose of the control and the type of control they are about to use.</p>
+<p>A checkbox is another easy example because its state can change. When the checkbox is selected, the browser can expose that checked state through the accessibility API. Assistive technology can use the information to tell the user whether the option is checked or unchecked. Similar mappings help communicate headings, links, text fields, and other interface parts so people can move through a page and understand what is available.</p>
+<div class="example-grid">
+<article class="example"><h3>Button</h3><div class="card-copy"><strong>Role:</strong> button<br><strong>Name:</strong> Submit<br>The role tells assistive technology what kind of control it is, and the name explains its purpose.</div></article>
+<article class="example"><h3>Checkbox</h3><div class="card-copy"><strong>Role:</strong> checkbox<br><strong>State:</strong> checked or unchecked<br>The state tells the user whether the option is currently selected.</div></article>
+<article class="example"><h3>Heading</h3><div class="card-copy"><strong>Role:</strong> heading<br><strong>Level:</strong> for example, level 2<br>This information can help someone navigate the page by its sections.</div></article>
+</div>
+<h2>What the developer writes vs. what the browser exposes</h2>
+<p>Developers should normally use the correct built-in HTML element first, because native elements already have useful meaning and behavior. ARIA can add information when a custom interface needs it, but ARIA does not automatically make a control work with a keyboard or perform an action. The browser is responsible for exposing the semantics, while the website still needs to provide correct behavior. This is why accessible coding includes both meaningful markup and testing with different ways of interacting with a page.</p>
+<pre><code>&lt;button type="button"&gt;Submit&lt;/button&gt;
+
+&lt;label&gt;
+  &lt;input type="checkbox" name="updates"&gt;
+  Send me updates
+&lt;/label&gt;</code></pre>
+<div class="callout"><strong>Remember:</strong> Core-AAM describes how browsers expose accessibility information. It is not a JavaScript library that visitors add to a website.</div>
+</section>
+
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>CSIT Lab 10 · Core Accessibility API Mappings 1.1</p>
+  </footer>
+</body>
+</html>
