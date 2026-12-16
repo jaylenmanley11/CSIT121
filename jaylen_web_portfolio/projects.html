@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Course projects featuring HTML practice, CSS, website evaluation, and a candy tier list.">
+  <title>Projects | Jaylen's Web Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner"><h1 class="brand">Jaylen's Web Portfolio</h1><p class="tagline">A semester of learning, building, and improving for the web</p></div>
+    <nav aria-label="Main navigation"><div class="nav-inner">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="lessons.html">Lessons Learned</a>
+    </div></nav>
+  </header>
+  <main id="main">
+    <h2 class="page-title">My projects</h2>
+    <p class="page-lead">These projects represent different parts of the semester. Each one helped me practice a new skill and build on what I had learned before.</p>
+    <div class="project-list">
+      <article class="content-panel project-card">
+        <div><span class="pill">HTML foundations</span><h3>Learning Web Standards</h3><p>My early HTML practice focused on document structure, headings, paragraphs, ordered and unordered lists, and links to learning resources.</p></div><span class="project-number" aria-hidden="true">01</span>
+      </article>
+      <article class="content-panel project-card">
+        <div><span class="pill">CSS styling</span><h3>Learning CSS</h3><p>I practiced connecting an external stylesheet and using element, ID, and class selectors to change the look of a page.</p></div><span class="project-number" aria-hidden="true">02</span>
+      </article>
+      <article class="content-panel project-card">
+        <div><span class="pill">Evaluation &amp; accessibility</span><h3>Baltimore Ravens Website Evaluation</h3><p>I reviewed the Ravens website's audience, organization, CRAP design principles, accessibility, effectiveness, and engagement.</p><p><a href="https://www.baltimoreravens.com/" target="_blank" rel="noopener noreferrer">Visit the Baltimore Ravens website</a> · <a href="https://www.accessibilitychecker.org/" target="_blank" rel="noopener noreferrer">Accessibility Checker</a></p></div><span class="project-number" aria-hidden="true">03</span>
+      </article>
+      <article class="content-panel project-card">
+        <div><span class="pill">Tables &amp; forms</span><h3>Candy Tier List and Feedback Form</h3><p>I used a table to rank candy and created a form where visitors can share their opinions. The images below are the candy images included with this portfolio.</p></div><span class="project-number" aria-hidden="true">04</span>
+      </article>
+    </div>
+    <section aria-labelledby="candy-title">
+      <h2 class="section-heading" id="candy-title">Candy ranking sample</h2>
+      <p class="intro">A sample of the candy rankings from my tier-list project.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>My candy tier list</caption>
+          <thead><tr><th scope="col">Tier</th><th scope="col">Candy</th><th scope="col">Why it is here</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" class="tier tier-s">S</th><td>KitKat</td><td>A favorite chocolate snack.</td></tr>
+            <tr><th scope="row" class="tier tier-a">A</th><td>Haribo Goldbears</td><td>A classic gummy candy with different fruit flavors.</td></tr>
+            <tr><th scope="row" class="tier tier-b">B</th><td>Skittles</td><td>A fruity candy option.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card-grid">
+        <figure class="card"><img src="images/KitKat.webp" alt="A red KitKat wrapper with a chocolate wafer bar"><figcaption>KitKat chocolate bar</figcaption></figure>
+        <figure class="card"><img src="images/Haribo.webp" alt="A bag of Haribo Goldbears gummy candy"><figcaption>Haribo Goldbears gummy candy</figcaption></figure>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><p>&copy; 2026 Jaylen's Web Portfolio</p><p>Created for a web development course</p></div></footer>
+</body>
+</html>
